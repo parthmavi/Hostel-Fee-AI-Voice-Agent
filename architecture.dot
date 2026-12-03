@@ -1,0 +1,24 @@
+digraph G {
+ graph [rankdir=TB,bgcolor=white,pad=.25,nodesep=.35,ranksep=.45,label="Hostel fee voice agent | architecture",labelloc=t,fontsize=20,fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fillcolor="#EAF3F5",color="#48737B",fontname="DejaVu Sans",fontsize=11,margin=".18,.12"];
+ edge [color="#55717A",fontname="DejaVu Sans",fontsize=9];
+ caller [label="Ordinary phone\nVerified, consenting tester"];
+ twilio [label="Twilio Voice\nPSTN • speech recognition • TTS"];
+ server [label="Python webhook server\nStart • turn • status\nSignature validation",fillcolor="#D0E8E8"];
+ trigger [label="Admin dashboard / API\nCampaign + student IDs"];
+ queue [label="SQLite durable job queue\n5 active calls • retry • dedupe"];
+ worker [label="Dispatcher\nRate-limited Calls API"];
+ agent [label="Conversation state machine\nLanguage • ID/PIN • intent\nGrounded bilingual answers"];
+ data [label="25 mock students + FAQ\nNo real account data"];
+ gemini [label="Optional Gemini classifier\nAllowlisted intent only"];
+ logs [label="SQLite calls + events\nSID • stage • transcript • errors"];
+ fallback [label="Provider-hosted fallback\nSpoken apology + hangup",fillcolor="#FFF0D9"];
+ {rank=same;caller;trigger} {rank=same;twilio;queue} {rank=same;server;worker} {rank=same;agent;logs} {rank=same;data;gemini;fallback}
+ caller -> twilio [dir=both,label="audio"];
+ trigger -> queue [label="enqueue"];
+ queue -> worker [label="atomic claim"];
+ worker -> twilio [label="dial"];
+ twilio -> server [dir=both,label="HTTPS / TwiML"];
+ server -> agent [dir=both]; agent -> data [dir=both];agent -> gemini [dir=both,style=dashed];server -> logs;worker -> logs;logs -> trigger [style=dashed,label="search"];
+ twilio -> fallback [style=dashed,label="if configured",constraint=false];
+}

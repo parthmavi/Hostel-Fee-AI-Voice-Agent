@@ -1,0 +1,34 @@
+{
+  "measurement": "LOCAL SYNTHETIC HTTP; no telephone audio, carrier, STT or TTS",
+  "callers": 1000,
+  "concurrency": 100,
+  "successful": 1000,
+  "failed": 0,
+  "sample_errors": [],
+  "wall_seconds": 9.696,
+  "calls_per_second": 103.13,
+  "http_requests": 9000,
+  "http_ms": {
+    "p50": 12.67,
+    "p95": 555.28,
+    "p99": 1281.12,
+    "max": 3580.86
+  },
+  "app_ms_sample_last_300_calls": {
+    "p50": 0.93,
+    "p95": 145.81,
+    "count": 1758
+  },
+  "outbound": {
+    "first_trigger": {
+      "queued": 7,
+      "duplicates_skipped": 0
+    },
+    "duplicate_trigger": {
+      "queued": 0,
+      "duplicates_skipped": 7
+    },
+    "peak_active_observed": 5,
+    "completed": 7
+  }
+}

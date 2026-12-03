@@ -1,0 +1,12 @@
+test_grounded_data (test_agent.FlowTests.test_grounded_data) ... ok
+test_hangup (test_agent.FlowTests.test_hangup) ... ok
+test_memory_switch_and_callback (test_agent.FlowTests.test_memory_switch_and_callback) ... ok
+test_no_disclosure_and_wrong_pin (test_agent.FlowTests.test_no_disclosure_and_wrong_pin) ... ok
+test_outbound_personalization (test_agent.FlowTests.test_outbound_personalization) ... ok
+test_retry_and_dedupe (test_agent.FlowTests.test_retry_and_dedupe) ... ok
+test_silence (test_agent.FlowTests.test_silence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.080s
+
+OK

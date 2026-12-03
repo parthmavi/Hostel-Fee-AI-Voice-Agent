@@ -1,0 +1,22 @@
+{
+  "payment": {
+    "en": "Use the mock hostel portal or visit the hostel accounts desk. Never share card details or OTPs on a call.",
+    "hi": "मॉक हॉस्टल पोर्टल या हॉस्टल लेखा कार्यालय में भुगतान करें। फोन पर कार्ड या ओ टी पी साझा न करें।"
+  },
+  "late": {
+    "en": "The mock policy charges 100 rupees after the due date. Contact accounts if you need an extension.",
+    "hi": "मॉक नियम के अनुसार अंतिम तारीख के बाद सौ रुपये शुल्क है। समय बढ़ाने के लिए लेखा कार्यालय से संपर्क करें।"
+  },
+  "hours": {
+    "en": "The mock accounts desk is open Monday to Friday, 10 AM to 4 PM.",
+    "hi": "मॉक लेखा कार्यालय सोमवार से शुक्रवार सुबह दस से शाम चार बजे तक खुला है।"
+  },
+  "receipt": {
+    "en": "Download your receipt from the mock hostel portal after payment.",
+    "hi": "भुगतान के बाद मॉक हॉस्टल पोर्टल से रसीद डाउनलोड करें।"
+  },
+  "extension": {
+    "en": "I cannot approve an extension, but you can request a callback from accounts.",
+    "hi": "मैं समय नहीं बढ़ा सकता, लेकिन लेखा कार्यालय से कॉलबैक का अनुरोध कर सकता हूँ।"
+  }
+}

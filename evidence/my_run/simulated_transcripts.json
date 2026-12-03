@@ -1,0 +1,534 @@
+[
+  {
+    "id": "SIM-IN-4-512f921a",
+    "direction": "inbound",
+    "job_id": null,
+    "attempt": 0,
+    "stage": "ended",
+    "created": 1796319628.4314435,
+    "updated": 1796319628.7514334,
+    "outcome": "completed",
+    "verified": true,
+    "callback": false,
+    "events": [
+      {
+        "ts": 1796319628.4324636,
+        "stage": "answered",
+        "detail": "Hello, this is the automated mock hostel fee assistant. We log conversations for this demo. Hang up to decline. For English press 1. हिंदी के लिए 2 दबाएँ।",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.4594808,
+        "stage": "caller",
+        "detail": "1",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.4594808,
+        "stage": "agent",
+        "detail": "Enter your four digit mock student ID.",
+        "ms": 8.427
+      },
+      {
+        "ts": 1796319628.5287967,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.5287967,
+        "stage": "agent",
+        "detail": "Enter your four digit demo PIN. Never enter a real bank PIN.",
+        "ms": 18.596
+      },
+      {
+        "ts": 1796319628.6160438,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6160438,
+        "stage": "agent",
+        "detail": "Thank you, Aarav. You are verified. How can I help?",
+        "ms": 65.342
+      },
+      {
+        "ts": 1796319628.6257744,
+        "stage": "caller",
+        "detail": "how much do I owe",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6257744,
+        "stage": "agent",
+        "detail": "Your mock outstanding balance is 1500 rupees.",
+        "ms": 2.159
+      },
+      {
+        "ts": 1796319628.7177508,
+        "stage": "caller",
+        "detail": "weather tomorrow",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.7177508,
+        "stage": "agent",
+        "detail": "I can only help with hostel fees, due dates, payments and receipts. Say callback to reach accounts.",
+        "ms": 19.529
+      },
+      {
+        "ts": 1796319628.7262464,
+        "stage": "caller",
+        "detail": "bye",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.7262464,
+        "stage": "agent",
+        "detail": "Thank you. Goodbye.",
+        "ms": 3.282
+      },
+      {
+        "ts": 1796319628.7262464,
+        "stage": "conversation_ended",
+        "detail": "normal or safety exit",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.8411317,
+        "stage": "provider_status",
+        "detail": "completed",
+        "ms": null
+      }
+    ]
+  },
+  {
+    "id": "SIM-IN-0-8a426edd",
+    "direction": "inbound",
+    "job_id": null,
+    "attempt": 0,
+    "stage": "ended",
+    "created": 1796319628.4233792,
+    "updated": 1796319628.7113378,
+    "outcome": "completed",
+    "verified": true,
+    "callback": false,
+    "events": [
+      {
+        "ts": 1796319628.4233792,
+        "stage": "answered",
+        "detail": "Hello, this is the automated mock hostel fee assistant. We log conversations for this demo. Hang up to decline. For English press 1. हिंदी के लिए 2 दबाएँ।",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.4762394,
+        "stage": "caller",
+        "detail": "1",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.4762394,
+        "stage": "agent",
+        "detail": "Enter your four digit mock student ID.",
+        "ms": 12.912
+      },
+      {
+        "ts": 1796319628.5224297,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.5224297,
+        "stage": "agent",
+        "detail": "Enter your four digit demo PIN. Never enter a real bank PIN.",
+        "ms": 3.484
+      },
+      {
+        "ts": 1796319628.6394682,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6414754,
+        "stage": "agent",
+        "detail": "Thank you, Aarav. You are verified. How can I help?",
+        "ms": 103.658
+      },
+      {
+        "ts": 1796319628.65513,
+        "stage": "caller",
+        "detail": "how much do I owe",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.65513,
+        "stage": "agent",
+        "detail": "Your mock outstanding balance is 1500 rupees.",
+        "ms": 3.112
+      },
+      {
+        "ts": 1796319628.6841397,
+        "stage": "caller",
+        "detail": "repeat",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6862676,
+        "stage": "agent",
+        "detail": "Your mock outstanding balance is 1500 rupees.",
+        "ms": 5.124
+      },
+      {
+        "ts": 1796319628.7021685,
+        "stage": "caller",
+        "detail": "bye",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.7041762,
+        "stage": "agent",
+        "detail": "Thank you. Goodbye.",
+        "ms": 7.372
+      },
+      {
+        "ts": 1796319628.7041762,
+        "stage": "conversation_ended",
+        "detail": "normal or safety exit",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.71327,
+        "stage": "provider_status",
+        "detail": "completed",
+        "ms": null
+      }
+    ]
+  },
+  {
+    "id": "SIM-IN-3-7a974c41",
+    "direction": "inbound",
+    "job_id": null,
+    "attempt": 0,
+    "stage": "ended",
+    "created": 1796319628.4233792,
+    "updated": 1796319629.2857413,
+    "outcome": "completed",
+    "verified": true,
+    "callback": true,
+    "events": [
+      {
+        "ts": 1796319628.745891,
+        "stage": "answered",
+        "detail": "Hello, this is the automated mock hostel fee assistant. We log conversations for this demo. Hang up to decline. For English press 1. हिंदी के लिए 2 दबाएँ।",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.9343643,
+        "stage": "caller",
+        "detail": "2",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.9343643,
+        "stage": "agent",
+        "detail": "चार अंकों का मॉक छात्र आई डी दर्ज करें।",
+        "ms": 117.898
+      },
+      {
+        "ts": 1796319628.975063,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.975063,
+        "stage": "agent",
+        "detail": "चार अंकों का डेमो पिन दर्ज करें। असली बैंक पिन न डालें।",
+        "ms": 32.067
+      },
+      {
+        "ts": 1796319628.9853828,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.9853828,
+        "stage": "agent",
+        "detail": "धन्यवाद। पहचान सत्यापित है। मैं कैसे मदद करूँ?",
+        "ms": 5.51
+      },
+      {
+        "ts": 1796319629.0357008,
+        "stage": "caller",
+        "detail": "मेरा बकाया कितना है",
+        "ms": null
+      },
+      {
+        "ts": 1796319629.0357008,
+        "stage": "agent",
+        "detail": "आपका मॉक बकाया 2000 रुपये है।",
+        "ms": 23.406
+      },
+      {
+        "ts": 1796319629.1968973,
+        "stage": "caller",
+        "detail": "कॉलबैक",
+        "ms": null
+      },
+      {
+        "ts": 1796319629.198061,
+        "stage": "agent",
+        "detail": "मैंने मॉक लेखा टीम के लिए कॉलबैक का अनुरोध दर्ज कर लिया है।",
+        "ms": 26.111
+      },
+      {
+        "ts": 1796319629.198061,
+        "stage": "callback_requested",
+        "detail": "Mock callback ticket; manual follow-up",
+        "ms": null
+      },
+      {
+        "ts": 1796319629.2757604,
+        "stage": "caller",
+        "detail": "अलविदा",
+        "ms": null
+      },
+      {
+        "ts": 1796319629.2757604,
+        "stage": "agent",
+        "detail": "धन्यवाद। फिर मिलेंगे।",
+        "ms": 24.552
+      },
+      {
+        "ts": 1796319629.2757604,
+        "stage": "conversation_ended",
+        "detail": "normal or safety exit",
+        "ms": null
+      },
+      {
+        "ts": 1796319629.2857413,
+        "stage": "provider_status",
+        "detail": "completed",
+        "ms": null
+      }
+    ]
+  },
+  {
+    "id": "SIM-IN-2-8eaef3a5",
+    "direction": "inbound",
+    "job_id": null,
+    "attempt": 0,
+    "stage": "ended",
+    "created": 1796319628.4233792,
+    "updated": 1796319630.435438,
+    "outcome": "completed",
+    "verified": true,
+    "callback": false,
+    "events": [
+      {
+        "ts": 1796319630.143938,
+        "stage": "answered",
+        "detail": "Hello, this is the automated mock hostel fee assistant. We log conversations for this demo. Hang up to decline. For English press 1. हिंदी के लिए 2 दबाएँ।",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.2868946,
+        "stage": "caller",
+        "detail": "1",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.2877746,
+        "stage": "agent",
+        "detail": "Enter your four digit mock student ID.",
+        "ms": 57.542
+      },
+      {
+        "ts": 1796319630.295321,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.295321,
+        "stage": "agent",
+        "detail": "Enter your four digit demo PIN. Never enter a real bank PIN.",
+        "ms": 2.336
+      },
+      {
+        "ts": 1796319630.3206446,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.3206446,
+        "stage": "agent",
+        "detail": "Thank you, Aarav. You are verified. How can I help?",
+        "ms": 16.376
+      },
+      {
+        "ts": 1796319630.3545327,
+        "stage": "caller",
+        "detail": "how much do I owe",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.3545327,
+        "stage": "agent",
+        "detail": "Your mock outstanding balance is 1500 rupees.",
+        "ms": 5.675
+      },
+      {
+        "ts": 1796319630.3914618,
+        "stage": "caller",
+        "detail": "payment",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.3914618,
+        "stage": "agent",
+        "detail": "The service is temporarily unavailable. Please try again or say callback.",
+        "ms": 3.083
+      },
+      {
+        "ts": 1796319630.3914618,
+        "stage": "error",
+        "detail": "simulated_service_failure",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.4050555,
+        "stage": "caller",
+        "detail": "bye",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.4050555,
+        "stage": "agent",
+        "detail": "Thank you. Goodbye.",
+        "ms": 2.769
+      },
+      {
+        "ts": 1796319630.4050555,
+        "stage": "conversation_ended",
+        "detail": "normal or safety exit",
+        "ms": null
+      },
+      {
+        "ts": 1796319630.435438,
+        "stage": "provider_status",
+        "detail": "completed",
+        "ms": null
+      }
+    ]
+  },
+  {
+    "id": "SIM-IN-1-73c859e1",
+    "direction": "inbound",
+    "job_id": null,
+    "attempt": 0,
+    "stage": "ended",
+    "created": 1796319628.4227352,
+    "updated": 1796319628.6710875,
+    "outcome": "completed",
+    "verified": true,
+    "callback": false,
+    "events": [
+      {
+        "ts": 1796319628.4444833,
+        "stage": "answered",
+        "detail": "Hello, this is the automated mock hostel fee assistant. We log conversations for this demo. Hang up to decline. For English press 1. हिंदी के लिए 2 दबाएँ।",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.5580142,
+        "stage": "caller",
+        "detail": "2",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.5580142,
+        "stage": "agent",
+        "detail": "चार अंकों का मॉक छात्र आई डी दर्ज करें।",
+        "ms": 48.813
+      },
+      {
+        "ts": 1796319628.5689754,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.5689754,
+        "stage": "agent",
+        "detail": "चार अंकों का डेमो पिन दर्ज करें। असली बैंक पिन न डालें।",
+        "ms": 3.0
+      },
+      {
+        "ts": 1796319628.5884562,
+        "stage": "caller",
+        "detail": "[redacted keypad]",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.5884562,
+        "stage": "agent",
+        "detail": "धन्यवाद। पहचान सत्यापित है। मैं कैसे मदद करूँ?",
+        "ms": 8.504
+      },
+      {
+        "ts": 1796319628.6160438,
+        "stage": "caller",
+        "detail": "मेरा बकाया कितना है",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6160438,
+        "stage": "agent",
+        "detail": "आपका मॉक बकाया 2000 रुपये है।",
+        "ms": 11.428
+      },
+      {
+        "ts": 1796319628.6484175,
+        "stage": "caller",
+        "detail": "दोबारा",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6484175,
+        "stage": "agent",
+        "detail": "आपका मॉक बकाया 2000 रुपये है।",
+        "ms": 2.278
+      },
+      {
+        "ts": 1796319628.6654067,
+        "stage": "caller",
+        "detail": "अलविदा",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.6654067,
+        "stage": "agent",
+        "detail": "धन्यवाद। फिर मिलेंगे।",
+        "ms": 3.358
+      },
+      {
+        "ts": 1796319628.6654067,
+        "stage": "conversation_ended",
+        "detail": "normal or safety exit",
+        "ms": null
+      },
+      {
+        "ts": 1796319628.767019,
+        "stage": "provider_status",
+        "detail": "completed",
+        "ms": null
+      }
+    ]
+  }
+]

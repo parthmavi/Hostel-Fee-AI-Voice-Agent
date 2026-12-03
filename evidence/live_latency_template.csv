@@ -1,0 +1,2 @@
+call_sid,language,turn_id,end_of_caller_speech_seconds,first_agent_audio_seconds,latency_seconds,notes
+,,,,,,PENDING - fill with actual consenting live call measurements
